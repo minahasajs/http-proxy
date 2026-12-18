@@ -57,7 +57,7 @@
   },
   "homepage": "https://minahasajs.bintvn.com/guide/plugins/http-proxy",
   "peerDependencies": {
-    "minahasa": "^0.0.11"
+    "minahasa": "^0.0.11 || 0.0.13"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
