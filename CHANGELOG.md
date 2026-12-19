@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.1] - 2026-12-19
+
+### Changed
+
+- Add support for Minahasa 0.0.13 and retain support for core 0.0.11. The proxy can run on a single application or on a host from `@minahasa.js/virtual-host`.
+
 ## [0.0.0] - 2026-12-17
 
 ### Added
