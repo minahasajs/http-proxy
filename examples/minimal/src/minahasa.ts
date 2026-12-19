@@ -1,5 +1,6 @@
 import { proxy } from '@minahasa.js/http-proxy';
-import { defineApp, VirtualHost } from 'minahasa';
+import { defineApp } from 'minahasa';
+import { VirtualHost } from '@minahasa.js/virtual-host';
 
 const localhost = new VirtualHost({
   default: true,

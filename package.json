@@ -1,6 +1,6 @@
 {
   "name": "@minahasa.js/http-proxy",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "HTTP Proxy plugin for Minahasa.js",
   "type": "module",
   "main": "./dist/cjs/index.js",
@@ -57,11 +57,11 @@
   },
   "homepage": "https://minahasajs.bintvn.com/guide/plugins/http-proxy",
   "peerDependencies": {
-    "minahasa": "^0.0.11 || 0.0.13"
+    "minahasa": "^0.0.11 || 0.0.13 || 0.0.14"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "minahasa": "^0.0.11",
+    "minahasa": "0.0.14",
     "prettier": "^3.10.2",
     "typescript": "^7.0.2"
   },
