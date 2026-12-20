@@ -42,4 +42,4 @@ Once plugin 0.0.1 is in the registry, the compatible upgrade command for that co
 npm install --strict-peer-deps --save-exact minahasa@0.0.11 "@minahasa.js/http-proxy@0.0.1"
 ```
 
-For CLI commands with core 0.0.14, install `@minahasa.js/cli@0.0.0` separately. Use a regular dependency when production runs `minahasa start`; otherwise a dev dependency is sufficient.
+For CLI commands with core 0.0.14, install `@minahasa.js/cli` separately. Use a regular dependency when production runs `minahasa start`; otherwise a dev dependency is sufficient.
