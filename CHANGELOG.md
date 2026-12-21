@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.3] - 2026-12-20
+
+### Changed
+
+- Update minahasa dependencies to v0.0.15
+
 ### Changed
 
 - The repository example uses the global Minahasa CLI by default. The plugin continues to use the project's core through its existing peer dependency.
